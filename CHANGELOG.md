@@ -33,6 +33,14 @@ App: PWA im GitHub-Repo skriptm/IG (GitHub Pages). Reiter: Übersicht, Follower,
 
 ## Verlauf
 
+### 30.11.2026 – Projekt eingefroren (App unverändert, v1.18.1)
+- Entscheidung André: Engagement macht er abends selbst (15–30 Min.), Fokus auf Videos und YouTube. Automatisch bleibt nur die Antwort auf Kommentare unter seinen Posts.
+- Make deaktiviert (nicht gelöscht): IG App API 10161848, App Init 10171545, Posts 10139638, Insights 10149108, Hub-Alarm 10170662, Button 10149203, Test 10212259. Die App zeigt damit nur noch den letzten Stand.
+- Auto-Reply 2841603 bleibt aktiv, Gegenbesuch-Route entfernt (spart 1 Credit pro Kommentar).
+- Geplante Aufträge „IG Wochen-Check Tokens“ und „IG Growth – Wochen-Backup“ deaktiviert.
+- Skill instagram-comment-helper wird nicht mehr genutzt. Credits-Szenario wird nicht gebaut.
+- Apps Script: André stellt `MODE` auf `aus`. Später möglich: Apps Script statt Make für den Auto-Reply, dann Make kündigen.
+
 ### 25.11.2026 – v1.18.1 (Auto-Reply: Not-Aus und Tagesgrenze)
 - Apps Script: `MODE = aus` stoppt jeden Lauf sofort (keine Instagram- und Claude-Aufrufe). Höchstens 25 gepostete Antworten pro Tag (`CFG.MAX_PER_DAY`), darüber Status „tageslimit“ im Protokoll, ohne Claude-Aufruf.
 - Notfall: André schreibt im Chat „Stop“ → Claude schaltet die Make-Szenarien ab und setzt die Pause. André stellt im Apps Script `MODE` auf `aus`. Kein Not-Aus-Knopf in der App (bewusst).

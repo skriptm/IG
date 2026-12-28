@@ -33,6 +33,11 @@ App: PWA im GitHub-Repo skriptm/IG (GitHub Pages). Reiter: Übersicht, Follower,
 
 ## Verlauf
 
+### 28.12.2026 – Auto-Reply persönlicher (Make, App unverändert)
+- Prompt in 2841603 (Modul 21) neu: geht kurz auf den Kommentar ein (Lob, Witz, Stimmung), 3–10 Wörter, Vorname nur wenn eindeutig im Benutzernamen, Sprache des Kommentars. Keine festen Dank-Formeln mehr.
+- Weiter SKIP bei echten Fragen, neu auch bei Spam. Nichts über Bild oder Ort erfinden. Filter vor dem Posten unverändert.
+- Prompt deutlich kürzer, Ziel: weniger Credits pro Antwort (vorher ca. 8).
+
 ### 30.11.2026 – Projekt eingefroren (App unverändert, v1.18.1)
 - Entscheidung André: Engagement macht er abends selbst (15–30 Min.), Fokus auf Videos und YouTube. Automatisch bleibt nur die Antwort auf Kommentare unter seinen Posts.
 - Make deaktiviert (nicht gelöscht): IG App API 10161848, App Init 10171545, Posts 10139638, Insights 10149108, Hub-Alarm 10170662, Button 10149203, Test 10212259. Die App zeigt damit nur noch den letzten Stand.
